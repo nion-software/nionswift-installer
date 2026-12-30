@@ -146,8 +146,8 @@ jobs:
         # python -m pip install ./nionswift-eels-analysis
         # python -m pip install ./nionswift-usim
 
-        # install the latest released version in the activated Python environment.
-        python -m pip install nionswift nionswift-tool nionswift-eels-analysis nionswift-usim
+        # install the packages in the activated Python environment, at the versions which constraints.txt gives.
+        python -m pip install -c constraints.txt nionswift nionswift-tool nionswift-eels-analysis nionswift-usim
 
         # deactivate the environment since everything is installed.
         deactivate

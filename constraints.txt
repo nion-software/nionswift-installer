@@ -1,0 +1,11 @@
+# versions of the nion packages in the installers. each build installs its own list of packages with pip, and
+# passes this file with -c, so that a version here applies only to a package which that build installs.
+niondata==15.10.0
+nionswift==16.18.1
+nionswift-eels-analysis==0.6.17
+nionswift-instrumentation==23.8.0
+nionswift-io==15.6.0
+nionswift-tool==5.3.0
+nionswift-usim==5.4.3
+nionui==11.1.0
+nionutils==4.14.3
