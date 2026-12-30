@@ -36,17 +36,17 @@ jobs:
       # python_version specifies which version of Python to use.
       # this should be regularly updated to the latest usable version.
       # release_name names the zip and msi files which the build produces.
-      release_name: NionSwift-16.18.1-20260711
+      release_name: NionSwift-16.18.2-20261230
       product_name: NionSwift-16
-      product_identifier: Nion_Swift_16_18_1
+      product_identifier: Nion_Swift_16_18_2
       version_overall: 16
       version_major: 16
       version_minor: 18
-      version_patch: 1
+      version_patch: 2
       version_revision: ""
-      qt_version: 6.11.1
+      qt_version: 6.11.3
       qt_platform: msvc2022_64
-      python_version: 3.14.6
+      python_version: 3.14.11
       tool_source: nionswift-tool
       tool_source_version: 5.3.0
 

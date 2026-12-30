@@ -2,7 +2,7 @@
 # passes this file with -c, so that a version here applies only to a package which that build installs.
 # the nion packages are pinned, and other packages are given only floors.
 niondata==15.10.0
-nionswift==16.18.1
+nionswift==16.18.2
 nionswift-eels-analysis==0.6.17
 nionswift-instrumentation==23.8.0
 nionswift-io==15.6.0
