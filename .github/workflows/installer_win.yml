@@ -72,9 +72,8 @@ jobs:
         # next, install Qt using the aqt tool. only install the required Qt modules.
         # then configure the Qt6_DIR variable (used by cmake), install numpy (used by
         # cmake). then git clone the tool source code. finally run cmake.
-        # NOTE NOTE NOTE to install Qt 6.11, aqtinstall requires a release more recent than 3.3.0
+        # aqtinstall 3.3.0, its latest release, can't install Qt 6.11, so it is installed from a commit which can.
         pip install git+https://github.com/miurahr/aqtinstall.git@073e34d7c2ab4ae6961ed7cca690b3abd5ba5a7e
-        # pip install aqtinstall
         mkdir Qt
         echo "Installing Qt ${env:qt_version} (${env:qt_platform})"
         python -m aqt install-qt --outputdir Qt windows desktop ${env:qt_version} win64_${env:qt_platform}
@@ -94,7 +93,6 @@ jobs:
         pushd ${env:tool_source}
         echo "$(git config --get remote.origin.url): $(git rev-parse --symbolic-full-name HEAD), $(git rev-parse HEAD)" >> ../build_info.txt
         $GIT_REPO = (git config --get remote.origin.url).Split('/')[-1].Split('.')[0]
-        # $GIT_REF = (git rev-parse --symbolic-full-name HEAD).Trim()
         $GIT_REF = ${env:tool_source_version}
         $GIT_SHA = (git rev-parse HEAD).Trim()
         echo "GIT_REPO=${GIT_REPO} GIT_REF=${GIT_REF} GIT_SHA=${GIT_SHA}"
