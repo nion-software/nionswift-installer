@@ -91,7 +91,12 @@ jobs:
           export Qt6_DIR="$Qt6/lib/cmake/Qt6"
           # see https://bugreports.qt.io/browse/QTBUG-97615
           export CMAKE_PREFIX_PATH="$Qt6"
-          git clone https://github.com/nion-software/nionui-tool.git
+          git clone https://github.com/nion-software/nionui-tool.git --branch $tool_source_version --single-branch
+          # take the fix for the limited Python API, which followed this tool release, from master.
+          pushd nionui-tool
+          git fetch --no-tags origin master
+          git cherry-pick be6d044c12c1bb6f82015eba7586e7e9e82203d2
+          popd
           pushd nionui-tool/launcher
           PYTHON=`python -c "import sys; print(sys.executable, end='')"`
           GIT_REPO="nion-software/nionui-tool"
