@@ -15,7 +15,7 @@ AppDir:
     id: com.nion.nionswift
     name: NionSwift
     icon: NionSwift_Logo
-    version: 16.18.1
+    version: 16.18.2-20261230
     exec: usr/local/bin/NionSwiftLauncher/NionSwiftLauncher
 
   apt:
