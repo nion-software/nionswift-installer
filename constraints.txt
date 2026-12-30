@@ -1,5 +1,6 @@
-# versions of the nion packages in the installers. each build installs its own list of packages with pip, and
+# versions of the packages in the installers. each build installs its own list of packages with pip, and
 # passes this file with -c, so that a version here applies only to a package which that build installs.
+# the nion packages are pinned, and other packages are given only floors.
 niondata==15.10.0
 nionswift==16.18.1
 nionswift-eels-analysis==0.6.17
@@ -9,3 +10,11 @@ nionswift-tool==5.3.0
 nionswift-usim==5.4.3
 nionui==11.1.0
 nionutils==4.14.3
+
+# the time zone rules for British Columbia and Alberta, and tzlocal's mapping of their new Windows time zone keys.
+pytz>=2026.6
+tzdata>=2026.6
+tzlocal>=5.4.5
+
+# the certificate store, at the release which the microscope installer also takes.
+certifi>=2026.10.19
