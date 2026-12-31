@@ -15,11 +15,11 @@ jobs:
     strategy:
       matrix:
         # installer is always built with a specific version of Python
-        os: [macos-14]
+        os: [macos-15]
         python-version: ["3.14"]
         architecture: [x86_64]
         include:
-            - os: macos-14
+            - os: macos-15
               python-version: "3.14"
               architecture: arm64
 
